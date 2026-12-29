@@ -30,7 +30,7 @@ f1tv-webos/family7-webos/grandprixradio-webos) — don't hand-bump
 ## Rules
 
 - **Central app list:** this app is in `../webos-apps` (one Homebrew Channel repository for all our webOS apps). It is updated by hand:
-  after every release here, run `gh workflow run update.yml --repo ArnoldDeRuiter/webos-apps`. When this repo is renamed, removed or made private, update `apps.json` there by hand.
+  after every release here, run `ghm workflow run update.yml --repo ArnoldDeRuiter/webos-apps` (`ghm` is `gh` as ArnoldDeRuiter). When this repo is renamed, removed or made private, update `apps.json` there by hand.
 - Never `git push` — Captain pushes himself.
 - Don't modify anything under `vendor/` — upstream `magic_mapper` is
   intentionally unmodified and pinned.
